@@ -1,0 +1,452 @@
+/* ====== global CSS ====== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ====== HERO SECTION ====== */
+.hero {
+    position: relative;
+    height: 650px;
+    color: #fff;
+    background-image: url("/images/banner.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(7, 17, 32, 0.7);
+}
+
+.navbar {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.logo img {
+    width: 48px;
+    height: auto;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    column-gap: 30px;
+    font-size: 14px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-links a:hover {
+    color: #ff7a00;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 70px;
+}
+
+.hero-text {
+    max-width: 520px;
+}
+
+.hero-small-title {
+    color: #ff7a00;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.hero-text h1 {
+    font-size: 40px;
+    line-height: 1.3;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.btn-main {
+    display: inline-block;
+    padding: 12px 30px;
+    background: #ff7a00;
+    color: #fff;
+    border-radius: 3px;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-main:hover {
+    background: #ff9100;
+}
+
+.hero-image {
+    max-width: 350px;
+}
+
+/* ====== BRAND STRIP ====== */
+.brand-strip {
+    background: #ffffff;
+    padding: 40px 0;
+}
+
+.brand-list {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    row-gap: 20px;
+}
+
+.brand-list li img {
+    max-height: 80px;
+}
+
+/* ====== SERVICES SECTION ====== */
+.services {
+    background: #f5f5f5;
+    padding: 70px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.title-line {
+    width: 60px;
+    height: 2px;
+    background: #ff7a00;
+    margin: 0 auto 15px auto;
+}
+
+.section-title p {
+    max-width: 600px;
+    margin: 0 auto;
+    color: #777;
+    font-size: 14px;
+}
+
+/* use flex instead of grid */
+.service-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.service-card {
+    background: #fff;
+    border: 1px solid #eee;
+    padding: 30px 25px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.03);
+    flex: 0 0 calc(33.333% - 17px);
+}
+
+.service-card img {
+    width: 60px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.service-card p {
+    font-size: 14px;
+    color: #777;
+}
+
+/* ====== HIRE SECTION ====== */
+.hire {
+    padding: 70px 0;
+    background: #ffffff;
+}
+
+.hire-wrapper {
+    display: flex;
+    align-items: center;
+    column-gap: 40px;
+}
+
+.hire-image {
+    flex: 1;
+}
+
+.hire-text {
+    flex: 1;
+}
+
+.btn-small {
+    display: inline-block;
+    padding: 6px 16px;
+    border-radius: 20px;
+    background: #00c0ff;
+    color: #fff;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.hire-text h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.hire-text .highlight {
+    color: #ff7a00;
+}
+
+.hire-text p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.hire-call {
+    margin-top: 25px;
+    display: flex;
+    align-items: center;
+    column-gap: 15px;
+}
+
+.call-icon img {
+    width: 40px;
+}
+
+.call-text p {
+    color: #ff7a00;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.call-text h3 {
+    font-size: 20px;
+}
+
+/* ====== FOOTER ====== */
+.footer {
+    background: #111111;
+    color: #cccccc;
+    padding: 50px 0 30px;
+    font-size: 14px;
+}
+
+.footer-grid {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 30px;
+    row-gap: 30px;
+}
+
+.footer-grid > div {
+    flex: 1 1 180px;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+    margin-bottom: 15px;
+}
+
+.footer-logo img {
+    width: 48px;
+}
+
+.footer-logo h4 {
+    color: #ffffff;
+    font-size: 18px;
+}
+
+.footer-logo p {
+    color: #ff7a00;
+    font-size: 12px;
+}
+
+.footer-about-text {
+    margin-bottom: 20px;
+    color: #bbbbbb;
+}
+
+.footer-subtitle {
+    color: #ffffff;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.footer-form {
+    display: flex;
+    flex-direction: column;
+    row-gap: 8px;
+}
+
+.footer-form input {
+    padding: 10px;
+    border-radius: 3px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+.footer-form button {
+    padding: 10px;
+    border: none;
+    background: #ff7a00;
+    color: #fff;
+    font-size: 14px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.footer-form button:hover {
+    background: #ff9100;
+}
+
+.footer-col h4 {
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+}
+
+.footer-col ul li a {
+    color: #cccccc;
+    font-size: 14px;
+}
+
+.footer-col ul li a:hover {
+    color: #ff7a00;
+}
+
+.footer-col p {
+    margin-bottom: 10px;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 992px) {
+    .hero {
+        height: auto;
+        padding-bottom: 40px;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        align-items: flex-start;
+        row-gap: 30px;
+    }
+
+    .hero-image {
+        align-self: flex-end;
+        max-width: 280px;
+    }
+    .service-card {
+        flex: 0 0 calc(50% - 15px);
+    }
+
+    .hire-wrapper {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        column-gap: 15px;
+        font-size: 13px;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .service-card {
+        flex: 0 0 100%;
+    }
+
+    .brand-list {
+        justify-content: center;
+        column-gap: 25px;
+    }
+}
+
+@media (max-width: 576px) {
+    .navbar {
+        flex-direction: column;
+        row-gap: 10px;
+        text-align: center;
+    }
+
+    .hero-content {
+        align-items: center;
+    }
+
+    .hero-text {
+        text-align: center;
+    }
+
+    .hero-image {
+        align-self: center;
+    }
+}
